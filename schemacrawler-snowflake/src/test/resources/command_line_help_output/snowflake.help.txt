@@ -1,0 +1,16 @@
+** Connect to Snowflake
+
+      --database=<database>
+                          Database name
+      --host=<host>       Host name (account.region.snowflakecomputing.com)
+                          Required
+      --port=<port>       Port number
+                          Optional, defaults to 443
+      --server=<server>   --server=snowflake
+                          Loads SchemaCrawler plug-in for Snowflake
+      --warehouse=<warehouse>
+                          Warehouse name
+                          Optional, but recommended for query execution
+Add connection options to the `connect` command in the SchemaCrawler Shell
+
+

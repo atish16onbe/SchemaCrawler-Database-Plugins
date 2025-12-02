@@ -1,0 +1,24 @@
+-- SchemaCrawler
+-- http://www.schemacrawler.com
+-- Copyright (c) 2000-2025, Sualeh Fatehi <sualeh@hotmail.com>.
+-- All rights reserved.
+-- SPDX-License-Identifier: EPL-2.0
+
+SELECT
+  TABLE_CATALOG,
+  TABLE_SCHEMA,
+  TABLE_NAME,
+  TABLE_TYPE,
+  IS_TRANSIENT,
+  CLUSTERING_KEY,
+  ROW_COUNT,
+  BYTES,
+  RETENTION_TIME,
+  CREATED,
+  LAST_ALTERED,
+  AUTO_CLUSTERING_ON,
+  COMMENT
+FROM INFORMATION_SCHEMA.TABLES
+WHERE TABLE_TYPE IN ('BASE TABLE', 'TEMPORARY TABLE')
+ORDER BY TABLE_SCHEMA, TABLE_NAME
+

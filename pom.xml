@@ -22,6 +22,7 @@
     <module>schemacrawler-cassandra</module>
     <module>schemacrawler-derby</module>
     <module>schemacrawler-access</module>
+    <module>schemacrawler-snowflake</module>
     <module>schemacrawler-database-plugins-library-bom</module>
   </modules>
 
